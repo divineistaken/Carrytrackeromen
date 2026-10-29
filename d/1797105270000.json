@@ -1,0 +1,1687 @@
+{
+  "clan": "OMEN",
+  "checked": "2026-12-12 19:54:45 UTC",
+  "updated": "2026-12-12 19:31:54 UTC",
+  "total_wins": 2000,
+  "carries": {
+    "77dN7": 98,
+    "9JqCq": 83,
+    "RMv7n": 80,
+    "ED4in": 47,
+    "jdcnc": 47,
+    "-tZ6j": 40,
+    "87BRB": 37,
+    "sOtSV": 37,
+    "KKVM5": 31,
+    "TvR7M": 27,
+    "9mnVt": 23,
+    "ESXc7": 22,
+    "LVLmr": 21,
+    "RLB7M": 21,
+    "v-b8G": 20,
+    "7rmkd": 19,
+    "nrJqn": 19,
+    "byrLL": 18,
+    "trn8Q": 18,
+    "BqLLL": 17,
+    "BRmr8": 17,
+    "5rRrT": 16,
+    "RtQtq": 16,
+    "Q2BBq": 14,
+    "B8aUe": 13,
+    "CPT-Z": 13,
+    "ncvyd": 13,
+    "8tNRt": 12,
+    "RwYTr": 12,
+    "BGgwG": 11,
+    "lQQyG": 11,
+    "VRTNm": 11,
+    "7R252": 9,
+    "MVqjy": 9,
+    "RDhuO": 9,
+    "35wRD": 8,
+    "GDR8n": 8,
+    "Ln58q": 8,
+    "n2jvJ": 8,
+    "ShyDC": 8,
+    "55977": 7,
+    "8R2NQ": 7,
+    "9NRN7": 7,
+    "BKkLj": 7,
+    "cGNw2": 7,
+    "JBjBJ": 7,
+    "LTvb5": 7,
+    "n0XjG": 7,
+    "y2VDy": 7,
+    "7Tbr5": 6,
+    "89QNr": 6,
+    "9BQqQ": 6,
+    "_s2QT": 6,
+    "bLQrm": 6,
+    "DJMLD": 6,
+    "DKbV7": 6,
+    "DnbGD": 6,
+    "nBmLV": 6,
+    "tbb9N": 6,
+    "zkgyo": 6,
+    "bVn7c": 5,
+    "cOld3": 5,
+    "jc97C": 5,
+    "kNDVY": 5,
+    "LM858": 5,
+    "MTrLk": 5,
+    "Ot1we": 5,
+    "Qm95v": 5,
+    "sL3bB": 5,
+    "2222L": 4,
+    "25Kcy": 4,
+    "8Tmn9": 4,
+    "a8dq8": 4,
+    "Ap4cO": 4,
+    "b2NB5": 4,
+    "bQM9t": 4,
+    "BWWvw": 4,
+    "CTmLv": 4,
+    "FeEja": 4,
+    "JJJBJ": 4,
+    "JSEBO": 4,
+    "LnJvR": 4,
+    "q9rjJ": 4,
+    "rV8LQ": 4,
+    "VVgcY": 4,
+    "wR4IA": 4,
+    "wwWww": 4,
+    "5Rc7v": 3,
+    "75wBn": 3,
+    "8qbL8": 3,
+    "9nn5D": 3,
+    "bnrbN": 3,
+    "BtkKC": 3,
+    "eCydT": 3,
+    "fo6Vk": 3,
+    "GGwcV": 3,
+    "L-0sE": 3,
+    "LyNRr": 3,
+    "mqd5b": 3,
+    "mT2Rt": 3,
+    "NTQvL": 3,
+    "qBv2v": 3,
+    "qqQQq": 3,
+    "Reaal": 3,
+    "rqGqJ": 3,
+    "rQqRM": 3,
+    "TmbQN": 3,
+    "X22-J": 3,
+    "2Nrb2": 2,
+    "2v78t": 2,
+    "52LVQ": 2,
+    "55DrW": 2,
+    "7cgTM": 2,
+    "95bMV": 2,
+    "9n8LQ": 2,
+    "9VRVv": 2,
+    "bMDqB": 2,
+    "btr2V": 2,
+    "cWqJy": 2,
+    "d8OpL": 2,
+    "DB5C5": 2,
+    "GBGnd": 2,
+    "iEBAa": 2,
+    "JDYRD": 2,
+    "kl20D": 2,
+    "KUbRl": 2,
+    "MBBwL": 2,
+    "mL8qL": 2,
+    "MQBtq": 2,
+    "n79v9": 2,
+    "qQT79": 2,
+    "QYJcK": 2,
+    "R85T7": 2,
+    "rcrbG": 2,
+    "SjJlN": 2,
+    "tBLDw": 2,
+    "TfJ3h": 2,
+    "tqTqm": 2,
+    "vv5v7": 2,
+    "wBty8": 2,
+    "WCRJj": 2,
+    "0I6Y4": 1,
+    "0MGE6": 1,
+    "2LDMd": 1,
+    "2rbNR": 1,
+    "5cKTc": 1,
+    "5K5k5": 1,
+    "7dyvR": 1,
+    "8mtHx": 1,
+    "9CLn5": 1,
+    "9RbqM": 1,
+    "9VVcT": 1,
+    "a80tV": 1,
+    "b8WdT": 1,
+    "BdMrG": 1,
+    "BGdV2": 1,
+    "BtyDJ": 1,
+    "BvJRb": 1,
+    "C4dFP": 1,
+    "cb5Yy": 1,
+    "cmnwk": 1,
+    "Ctr5M": 1,
+    "Cvj7Q": 1,
+    "CVm5m": 1,
+    "DTttd": 1,
+    "dTygW": 1,
+    "G2NNT": 1,
+    "g7DND": 1,
+    "G8jdm": 1,
+    "gBbyq": 1,
+    "GbQyQ": 1,
+    "GQyyJ": 1,
+    "Gy7Dn": 1,
+    "J2dJR": 1,
+    "j2qCw": 1,
+    "jcWQb": 1,
+    "JdBVY": 1,
+    "JjQNW": 1,
+    "jnkL9": 1,
+    "jVCyC": 1,
+    "JvDvN": 1,
+    "KdqZI": 1,
+    "KwYGY": 1,
+    "LDCg9": 1,
+    "LDttJ": 1,
+    "Lv759": 1,
+    "m8T7T": 1,
+    "Maqpj": 1,
+    "MDmC5": 1,
+    "MmmmM": 1,
+    "mNR7v": 1,
+    "MrWG5": 1,
+    "MTNGy": 1,
+    "mvVT5": 1,
+    "NMMTQ": 1,
+    "nT8DR": 1,
+    "NWJQm": 1,
+    "ObnHJ": 1,
+    "q7gNJ": 1,
+    "q8q8q": 1,
+    "q9Tr8": 1,
+    "Qb7L8": 1,
+    "qBnLO": 1,
+    "QdRqb": 1,
+    "qK7TD": 1,
+    "qMmmM": 1,
+    "qqNV8": 1,
+    "qtV9v": 1,
+    "qw9VY": 1,
+    "r5j82": 1,
+    "rGB5C": 1,
+    "RnWNc": 1,
+    "rq9BR": 1,
+    "RzNpW": 1,
+    "sn8Wn": 1,
+    "StW86": 1,
+    "SURNy": 1,
+    "T2kGJ": 1,
+    "T2rQ7": 1,
+    "TQQbg": 1,
+    "UoDix": 1,
+    "V2ytT": 1,
+    "v792M": 1,
+    "VD22R": 1,
+    "VgQkk": 1,
+    "VMnYt": 1,
+    "VNb27": 1,
+    "vnJNR": 1,
+    "vrV79": 1,
+    "VvbLN": 1,
+    "vvRjD": 1,
+    "WJVkC": 1,
+    "wK9nq": 1,
+    "wRdyq": 1,
+    "wwRmR": 1,
+    "XKoCv": 1,
+    "ylE4D": 1,
+    "Yw9N7": 1
+  },
+  "carries_noncontest": {
+    "77dN7": 83,
+    "9JqCq": 77,
+    "RMv7n": 69,
+    "ED4in": 45,
+    "-tZ6j": 39,
+    "KKVM5": 31,
+    "sOtSV": 30,
+    "87BRB": 22,
+    "RLB7M": 21,
+    "TvR7M": 21,
+    "7rmkd": 19,
+    "nrJqn": 19,
+    "byrLL": 18,
+    "9mnVt": 17,
+    "BqLLL": 17,
+    "BRmr8": 17,
+    "Q2BBq": 14,
+    "B8aUe": 13,
+    "ncvyd": 13,
+    "8tNRt": 12,
+    "RwYTr": 12,
+    "BGgwG": 11,
+    "ESXc7": 11,
+    "5rRrT": 10,
+    "7R252": 9,
+    "LVLmr": 9,
+    "v-b8G": 9,
+    "GDR8n": 8,
+    "Ln58q": 8,
+    "35wRD": 7,
+    "9NRN7": 7,
+    "BKkLj": 7,
+    "cGNw2": 7,
+    "JBjBJ": 7,
+    "LTvb5": 7,
+    "n0XjG": 7,
+    "n2jvJ": 7,
+    "VRTNm": 7,
+    "DJMLD": 6,
+    "DKbV7": 6,
+    "jdcnc": 6,
+    "nBmLV": 6,
+    "tbb9N": 6,
+    "y2VDy": 6,
+    "zkgyo": 6,
+    "7Tbr5": 5,
+    "89QNr": 5,
+    "CPT-Z": 5,
+    "jc97C": 5,
+    "kNDVY": 5,
+    "LM858": 5,
+    "lQQyG": 5,
+    "MTrLk": 5,
+    "Ot1we": 5,
+    "Qm95v": 5,
+    "25Kcy": 4,
+    "8Tmn9": 4,
+    "9BQqQ": 4,
+    "b2NB5": 4,
+    "bQM9t": 4,
+    "bVn7c": 4,
+    "cOld3": 4,
+    "CTmLv": 4,
+    "LnJvR": 4,
+    "rV8LQ": 4,
+    "ShyDC": 4,
+    "VVgcY": 4,
+    "2222L": 3,
+    "55977": 3,
+    "75wBn": 3,
+    "9nn5D": 3,
+    "Ap4cO": 3,
+    "bLQrm": 3,
+    "bnrbN": 3,
+    "BtkKC": 3,
+    "eCydT": 3,
+    "FeEja": 3,
+    "GGwcV": 3,
+    "mqd5b": 3,
+    "mT2Rt": 3,
+    "rqGqJ": 3,
+    "rQqRM": 3,
+    "TmbQN": 3,
+    "wR4IA": 3,
+    "wwWww": 3,
+    "X22-J": 3,
+    "2v78t": 2,
+    "5Rc7v": 2,
+    "8qbL8": 2,
+    "9n8LQ": 2,
+    "9VRVv": 2,
+    "bMDqB": 2,
+    "btr2V": 2,
+    "cWqJy": 2,
+    "d8OpL": 2,
+    "DB5C5": 2,
+    "GBGnd": 2,
+    "iEBAa": 2,
+    "JDYRD": 2,
+    "JSEBO": 2,
+    "kl20D": 2,
+    "KUbRl": 2,
+    "L-0sE": 2,
+    "MBBwL": 2,
+    "mL8qL": 2,
+    "MQBtq": 2,
+    "n79v9": 2,
+    "NTQvL": 2,
+    "qqQQq": 2,
+    "qQT79": 2,
+    "QYJcK": 2,
+    "R85T7": 2,
+    "RDhuO": 2,
+    "RtQtq": 2,
+    "tBLDw": 2,
+    "tqTqm": 2,
+    "trn8Q": 2,
+    "wBty8": 2,
+    "0I6Y4": 1,
+    "0MGE6": 1,
+    "2LDMd": 1,
+    "2Nrb2": 1,
+    "2rbNR": 1,
+    "55DrW": 1,
+    "5K5k5": 1,
+    "7cgTM": 1,
+    "8mtHx": 1,
+    "9CLn5": 1,
+    "a80tV": 1,
+    "b8WdT": 1,
+    "BdMrG": 1,
+    "BGdV2": 1,
+    "BtyDJ": 1,
+    "BWWvw": 1,
+    "cmnwk": 1,
+    "Ctr5M": 1,
+    "Cvj7Q": 1,
+    "CVm5m": 1,
+    "DnbGD": 1,
+    "DTttd": 1,
+    "G2NNT": 1,
+    "g7DND": 1,
+    "G8jdm": 1,
+    "GQyyJ": 1,
+    "J2dJR": 1,
+    "j2qCw": 1,
+    "jcWQb": 1,
+    "JdBVY": 1,
+    "JJJBJ": 1,
+    "JjQNW": 1,
+    "KdqZI": 1,
+    "KwYGY": 1,
+    "LDCg9": 1,
+    "LDttJ": 1,
+    "LyNRr": 1,
+    "m8T7T": 1,
+    "Maqpj": 1,
+    "MDmC5": 1,
+    "mNR7v": 1,
+    "MrWG5": 1,
+    "MTNGy": 1,
+    "NMMTQ": 1,
+    "nT8DR": 1,
+    "NWJQm": 1,
+    "q7gNJ": 1,
+    "q9rjJ": 1,
+    "q9Tr8": 1,
+    "Qb7L8": 1,
+    "qBnLO": 1,
+    "qBv2v": 1,
+    "qK7TD": 1,
+    "qqNV8": 1,
+    "qtV9v": 1,
+    "qw9VY": 1,
+    "r5j82": 1,
+    "rcrbG": 1,
+    "Reaal": 1,
+    "RnWNc": 1,
+    "rq9BR": 1,
+    "RzNpW": 1,
+    "SjJlN": 1,
+    "sL3bB": 1,
+    "T2kGJ": 1,
+    "T2rQ7": 1,
+    "V2ytT": 1,
+    "VD22R": 1,
+    "VgQkk": 1,
+    "VMnYt": 1,
+    "VNb27": 1,
+    "vnJNR": 1,
+    "vrV79": 1,
+    "vv5v7": 1,
+    "VvbLN": 1,
+    "vvRjD": 1,
+    "WCRJj": 1,
+    "WJVkC": 1,
+    "wK9nq": 1,
+    "wRdyq": 1,
+    "wwRmR": 1,
+    "XKoCv": 1,
+    "ylE4D": 1,
+    "Yw9N7": 1
+  },
+  "carries_contest": {
+    "jdcnc": 41,
+    "trn8Q": 16,
+    "77dN7": 15,
+    "87BRB": 15,
+    "RtQtq": 14,
+    "LVLmr": 12,
+    "ESXc7": 11,
+    "RMv7n": 11,
+    "v-b8G": 11,
+    "MVqjy": 9,
+    "CPT-Z": 8,
+    "8R2NQ": 7,
+    "RDhuO": 7,
+    "sOtSV": 7,
+    "5rRrT": 6,
+    "9JqCq": 6,
+    "9mnVt": 6,
+    "_s2QT": 6,
+    "lQQyG": 6,
+    "TvR7M": 6,
+    "DnbGD": 5,
+    "55977": 4,
+    "a8dq8": 4,
+    "ShyDC": 4,
+    "sL3bB": 4,
+    "VRTNm": 4,
+    "bLQrm": 3,
+    "BWWvw": 3,
+    "fo6Vk": 3,
+    "JJJBJ": 3,
+    "q9rjJ": 3,
+    "52LVQ": 2,
+    "95bMV": 2,
+    "9BQqQ": 2,
+    "ED4in": 2,
+    "JSEBO": 2,
+    "LyNRr": 2,
+    "qBv2v": 2,
+    "Reaal": 2,
+    "TfJ3h": 2,
+    "-tZ6j": 1,
+    "2222L": 1,
+    "2Nrb2": 1,
+    "35wRD": 1,
+    "55DrW": 1,
+    "5cKTc": 1,
+    "5Rc7v": 1,
+    "7cgTM": 1,
+    "7dyvR": 1,
+    "7Tbr5": 1,
+    "89QNr": 1,
+    "8qbL8": 1,
+    "9RbqM": 1,
+    "9VVcT": 1,
+    "Ap4cO": 1,
+    "BvJRb": 1,
+    "bVn7c": 1,
+    "C4dFP": 1,
+    "cb5Yy": 1,
+    "cOld3": 1,
+    "dTygW": 1,
+    "FeEja": 1,
+    "gBbyq": 1,
+    "GbQyQ": 1,
+    "Gy7Dn": 1,
+    "jnkL9": 1,
+    "jVCyC": 1,
+    "JvDvN": 1,
+    "L-0sE": 1,
+    "Lv759": 1,
+    "MmmmM": 1,
+    "mvVT5": 1,
+    "n2jvJ": 1,
+    "NTQvL": 1,
+    "ObnHJ": 1,
+    "q8q8q": 1,
+    "QdRqb": 1,
+    "qMmmM": 1,
+    "qqQQq": 1,
+    "rcrbG": 1,
+    "rGB5C": 1,
+    "SjJlN": 1,
+    "sn8Wn": 1,
+    "StW86": 1,
+    "SURNy": 1,
+    "TQQbg": 1,
+    "UoDix": 1,
+    "v792M": 1,
+    "vv5v7": 1,
+    "WCRJj": 1,
+    "wR4IA": 1,
+    "wwWww": 1,
+    "y2VDy": 1
+  },
+  "names": {
+    "7rmkd": "[Omen] Hell kingdom",
+    "cGNw2": "[omen] MDD",
+    "77dN7": "[OMEN]Constantrunner",
+    "BqLLL": "[OMEN]beryll",
+    "Q2BBq": "[Omen]Bird",
+    "RLB7M": "[OMEN] Dreius",
+    "bQM9t": "[omen] rigel",
+    "kNDVY": "Hello? [OMEN]",
+    "DnbGD": "Bad [OMEN]",
+    "-tZ6j": "[omen] Numaey",
+    "RMv7n": "[omen] pictur",
+    "8R2NQ": "[omen] zim",
+    "nrJqn": "[omen] Merlh\u00e3o",
+    "CPT-Z": "Turkawka\ud83c\udf53[OMEN]",
+    "bLQrm": "[OMEN]Nenad",
+    "TvR7M": "[OMEN] Zanis",
+    "n0XjG": "Conqr[OMEN]",
+    "jdcnc": "[Omen] Neidhardt",
+    "FeEja": "femboyoveralls[omen]",
+    "RwYTr": "[Omen] \ud83d\udc40",
+    "8Tmn9": "\u00f8\u1f50\u03c4\u014d\u03c0\u03af\u03b1 [OMEN]",
+    "KKVM5": "Dan\u2728 [omen]",
+    "RDhuO": "Karo\ud83d\udd4a\ufe0f[omen]",
+    "87BRB": "[omen] caliphate",
+    "LTvb5": "Salmonella[Omen]",
+    "LM858": "[OMEN] CATALUNYA",
+    "8tNRt": "Nomiss mob [omen]",
+    "GDR8n": "[OMEN] Epsilon",
+    "BRmr8": "[OMEN] Billie eilish",
+    "8qbL8": "[OMEN] BOLIVIA",
+    "TfJ3h": "[omen] V",
+    "nBmLV": "[OMEN] Szlachta",
+    "LVLmr": "\u0455\u043d\u03b1\u043dz\u03b1\u042f\ud83d\udd4a\ufe0f\u3164\u3164\u3164[omen]",
+    "vv5v7": "\ud83d\udc9a \u028f\u0299oo [omen]",
+    "9NRN7": "I have a [OMEN]",
+    "rqGqJ": "[OMEN] \ud835\udcd9\ud835\udd02\ud835\udcf8\ud835\udcf1",
+    "DJMLD": "[OMEN] DELHI",
+    "tbb9N": "[OMEN] Potato Bob",
+    "qBv2v": "[Omen] Broken",
+    "ShyDC": "Nyla [OMEN]",
+    "LnJvR": "[omen] gg",
+    "VD22R": "[OMEN] Redacted 2R",
+    "zkgyo": "[omen] TigerMan",
+    "BGgwG": "[OMEN] Dante\ud83d\ude08",
+    "VVgcY": "Beppo [omen]",
+    "VMnYt": "[OMEN] atagrx",
+    "q7gNJ": "[omen] Player 433",
+    "wBty8": "[OMEN] Knightboy",
+    "ED4in": "[Omen]",
+    "mL8qL": "[OMEN]Oblong",
+    "75wBn": "[OMEN] atagrx",
+    "BtyDJ": "[omen] Player 206",
+    "tqTqm": "BibbyWott [OMEN]",
+    "cOld3": "[omen] Starlight",
+    "GGwcV": "[omen] Triumviratus",
+    "9JqCq": "[omen] Ax1S",
+    "iEBAa": "[OMEN] Mauryan",
+    "9VRVv": "[OMEN]\ud835\uddd4\ud835\uddf9\ud835\ude02\ud835\uddf0\ud835\uddee\ud835\uddff\ud835\uddf1",
+    "VRTNm": "zlfr [omen]",
+    "wR4IA": "[omen]PSYDrache[ANTI",
+    "bnrbN": "[Omen]NebmaatRa",
+    "VvbLN": "[omen] Player 720",
+    "WJVkC": "[omen]",
+    "sOtSV": "tityS [omen]",
+    "9BQqQ": "\ud83e\uddb6Zahid[omen]",
+    "trn8Q": "Dear [OMEN]",
+    "MmmmM": "[OMEN] Redacted mM",
+    "KdqZI": "Saggsai W[omen]",
+    "byrLL": "[OMEN]Silke",
+    "m8T7T": "[omen] N",
+    "5cKTc": "[omen] surn",
+    "eCydT": "[omen] ORTYSIA",
+    "TmbQN": "[OMEN] Hollow",
+    "BdMrG": "player 3[omen]",
+    "CTmLv": "gru3n[omen]",
+    "rQqRM": "[Omen]Markhan",
+    "StW86": "[omen] random 08",
+    "9mnVt": "[Omen] Tenkeld",
+    "jnkL9": "[omen] Merci",
+    "SjJlN": "Bad [Omen]",
+    "b2NB5": "Lemon[omen]",
+    "_s2QT": "\u26a1\ufe0etorm \ud83d\udd4a\ufe0f [omen]",
+    "v-b8G": "\u3164\u3164\u3164\u3164\ud835\udd6f \u3164\u3164\u3164\u3164[omen]\u3164",
+    "G8jdm": "[omen] sillll",
+    "GQyyJ": "[OMEN] Greenpeace",
+    "CVm5m": "[OMEN] ((Tr))",
+    "BKkLj": "[OMEN] Boris",
+    "Qm95v": "[OMEN] domi",
+    "cWqJy": "Player[omen]",
+    "XKoCv": "[omen] m a t h y",
+    "RtQtq": "BibiZ [omen]",
+    "Gy7Dn": "[omen] Skillissueist",
+    "5rRrT": "randomnames [omen]",
+    "qMmmM": "L [omen]",
+    "mNR7v": "[OMEN]HuntNazis",
+    "B8aUe": "[OMEN]Maki",
+    "ylE4D": "[omen] nubable",
+    "kl20D": "Nordtirol [Omen]",
+    "GBGnd": "[OMEN] LeYf",
+    "8mtHx": "[OMEN] MOO",
+    "9CLn5": "[OmEn] \ud83e\udd40",
+    "bMDqB": "[omen]Worlds Debts",
+    "LDttJ": "[omen] admired",
+    "rV8LQ": "[Omen] Dante",
+    "rGB5C": "[OMEN]Road to top 1",
+    "lQQyG": "[omen] M",
+    "q9rjJ": "[omen]",
+    "qBnLO": "\ud80c\udc00\ud80c\udc11\ud80c\udc12\ud80c\udc22\ud80c\udc23\ud80c\udc2c [OMEN]",
+    "9RbqM": "[OMEN]",
+    "89QNr": "[omen] xyz",
+    "R85T7": "[omen]\u9648",
+    "ESXc7": "[omen] Su",
+    "BWWvw": "Dela? [omen]",
+    "Lv759": "qb [omen]",
+    "tBLDw": "[omen] islam 286",
+    "Ot1we": "[OMEN] So long Good",
+    "wK9nq": "[omen] min",
+    "fo6Vk": "[Omen] Grim",
+    "sL3bB": "Fusser [omen]",
+    "2Nrb2": "[OMEN] Ivanovic",
+    "95bMV": "[OMEN] Slovak\u262d\ufe0f",
+    "2v78t": "[Omen]SpecialK\ud83c\udde8\ud83c\udde6",
+    "bVn7c": "[OMEN] Dvrxk",
+    "qqQQq": "AKva from [OMEN]",
+    "Ap4cO": "kess\u0274e\u042f\ud83d\udd4a\ufe0f[omen]",
+    "SURNy": "[omen] Surn",
+    "vnJNR": "[omen]guy",
+    "cmnwk": "[omen] Tide\ud83d\udd4a\ufe0fr",
+    "VgQkk": "[omen] Player 236",
+    "qqNV8": "[OMEN] Mogus",
+    "52LVQ": "[omen]Tirol",
+    "DTttd": "PUKEKO [OMEN]",
+    "Ctr5M": "[omen] Player 156",
+    "mT2Rt": "[omen] TessXArt",
+    "0I6Y4": "[OMEN]T\u00dcRK",
+    "gBbyq": "[OMEN]Playa",
+    "7cgTM": "[Omen]",
+    "jVCyC": "[OMEN] \u1d22\u1d1c\u029f\u1d1c\ua731",
+    "9VVcT": "[Omen] indra",
+    "jcWQb": "[omen] PlayZ",
+    "G2NNT": "[OMEN] Redacted NT",
+    "jc97C": "[omen] onlyside",
+    "MBBwL": "[OMEN] Dvrxk",
+    "ObnHJ": "[OMEN] clock",
+    "LyNRr": "Nyla [OMEN]",
+    "MTNGy": "[OMEN] Dvrxk",
+    "d8OpL": "[omen] Parker",
+    "JSEBO": "Foid [omen]",
+    "DB5C5": "[OMEN] Player 410",
+    "RnWNc": "[OMEN] Dvrxk",
+    "MQBtq": "[OMEN] Lost Somewher",
+    "n2jvJ": "Karlo [omen]",
+    "Qb7L8": "[OMEN] Rice",
+    "JjQNW": "[Omen] Bukkake",
+    "qtV9v": "[omen] SeePeeTea",
+    "wwRmR": "[omen] Zoe \ud83d\udd4a\ufe0f",
+    "X22-J": "Shehab\ud83c\uddea\ud83c\uddec [omen]",
+    "Cvj7Q": "[omen] Vault",
+    "JJJBJ": "SUPerior [omen]",
+    "KUbRl": "[OMEN] \ud83e\ude93",
+    "NMMTQ": "[OMEN] blake",
+    "a8dq8": "[omen] Kingofselling",
+    "2222L": "Myl\u00f8\ud83d\udd4a\ufe0f [omen]",
+    "QYJcK": "[OMEN] earning 67",
+    "NTQvL": "[OMEN] Asmodeus",
+    "sn8Wn": "[omen]Neidhardt",
+    "Yw9N7": "NotSpaceUK [OMEN]",
+    "g7DND": "Rams [OMEN]",
+    "7Tbr5": "[omen] MD\ud83d\udc40",
+    "V2ytT": "Pablo22 [omen]",
+    "MTrLk": "[omen] zyvic",
+    "Ln58q": "[omen]Estda",
+    "btr2V": "[OMEN]AMOXICILINA",
+    "DKbV7": "[omen] Player 159",
+    "WCRJj": "[omen] QueenOfHeels",
+    "mqd5b": "[omen]xyz",
+    "nT8DR": "[OMEN]Goblem",
+    "7R252": "[OMEN] VainGlory",
+    "MVqjy": "Darfy\ud83d\udd4a\ufe0f[omen]",
+    "qw9VY": "[OMEN] Aloria",
+    "ncvyd": "[Omen] mood",
+    "T2rQ7": "[OMEN]URS\ud83d\udc51",
+    "BtkKC": "[OMEN]",
+    "vvRjD": "[OMEN]DVRXK",
+    "5K5k5": "[omen] Silver",
+    "j2qCw": "[omen] 6769",
+    "35wRD": "[Omen]\u2604\ufe0fC\u00d6M\u00cbT\ud83d\udcab",
+    "BvJRb": "[omen]popcorn",
+    "9n8LQ": "[OMEN]Sirtabletop",
+    "JDYRD": "[omen] Temu Su",
+    "n79v9": "[OMEN] HYDRAA",
+    "y2VDy": "[omen] gayest straig",
+    "MrWG5": "[omen] new member",
+    "rq9BR": "[OMEN]Silke",
+    "2LDMd": "[omen] Animals",
+    "JBjBJ": "[Omen] Grind",
+    "T2kGJ": "\ud83e\udd87\ud835\udd74\ud835\udd91\ud835\udd86\ud835\udd93\ud83e\udd87 [omen]",
+    "Reaal": "\u0455\u043d\u03b1\u043dz\u03b1\u042f\ud83d\udd4a\ufe0f\u3164\u3164\u3164[omen]",
+    "NWJQm": "[omen]play",
+    "qQT79": "[OMEN] NEMO",
+    "TQQbg": "[omen]fftt",
+    "qK7TD": "[Omen] hun",
+    "C4dFP": "[omen] Aurocen",
+    "55977": "[omen]Hunter\ud83d\ude0b",
+    "cb5Yy": "[OMEN] rustywashed",
+    "9nn5D": "[omen] Animals",
+    "b8WdT": "[OMEN]",
+    "KwYGY": "[OMEN] Temu Su",
+    "5Rc7v": "[omen] Rolex",
+    "q8q8q": "deLuLu [OMEN]",
+    "v792M": "[OMEN] Slovak\u262d",
+    "QdRqb": "[OMEN] ShreyTrackpad",
+    "2rbNR": "[Omen]Re",
+    "MDmC5": "[OmeN]ouS",
+    "dTygW": "Arthur[OMEN]",
+    "Maqpj": "\ud83d\udc7b[Omen]",
+    "LDCg9": "[OMEN]Coco",
+    "RzNpW": "AMorE[oMEn]ia",
+    "mvVT5": "[Omen] Omega"
+  },
+  "wins": [
+    {
+      "time": "Sat, 12 Dec 2026 19:31:40 GMT",
+      "map": "South America",
+      "players": 20,
+      "gain": "0.02733",
+      "contest": false,
+      "carry": "7rmkd",
+      "carry_gold": 9.66,
+      "payout": [
+        [
+          "7rmkd",
+          9.66
+        ],
+        [
+          "Y2Qgt",
+          5.16
+        ],
+        [
+          "EjUlI",
+          2.12
+        ],
+        [
+          "qcJgd",
+          1.07
+        ]
+      ],
+      "clan_winners": [
+        "7rmkd"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 19:21:56 GMT",
+      "map": "South America",
+      "players": 20,
+      "gain": "0.02733",
+      "contest": false,
+      "carry": "JdBVY",
+      "carry_gold": 18.0,
+      "payout": [
+        [
+          "JdBVY",
+          18.0
+        ]
+      ],
+      "clan_winners": [
+        "JdBVY"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 18:20:07 GMT",
+      "map": "Europe",
+      "players": 20,
+      "gain": "0.02416",
+      "contest": false,
+      "carry": "BJCgq",
+      "carry_gold": 14.72,
+      "payout": [
+        [
+          "BJCgq",
+          14.72
+        ],
+        [
+          "-tZ6j",
+          1.28
+        ]
+      ],
+      "clan_winners": [
+        "-tZ6j"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 18:09:08 GMT",
+      "map": "South America",
+      "players": 20,
+      "gain": "0.02264",
+      "contest": false,
+      "carry": "YcbK2",
+      "carry_gold": 4.12,
+      "payout": [
+        [
+          "YcbK2",
+          4.12
+        ],
+        [
+          "-tZ6j",
+          4.06
+        ],
+        [
+          "v8wTB",
+          2.6
+        ],
+        [
+          "JDQ9t",
+          2.23
+        ],
+        [
+          "TJNLV",
+          1.88
+        ],
+        [
+          "DTwqG",
+          0.1
+        ]
+      ],
+      "clan_winners": [
+        "-tZ6j"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 17:53:27 GMT",
+      "map": "Japan",
+      "players": 20,
+      "gain": "0.02261",
+      "contest": false,
+      "carry": "m2cB2",
+      "carry_gold": 3.16,
+      "payout": [
+        [
+          "m2cB2",
+          3.16
+        ],
+        [
+          "cjwQn",
+          3.1
+        ],
+        [
+          "-tZ6j",
+          2.81
+        ],
+        [
+          "7TbV7",
+          1.84
+        ],
+        [
+          "MDjTV",
+          1.41
+        ],
+        [
+          "j7nvc",
+          1.38
+        ],
+        [
+          "7K8vC",
+          0.78
+        ],
+        [
+          "8bB9y",
+          0.53
+        ]
+      ],
+      "clan_winners": [
+        "-tZ6j"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 17:05:02 GMT",
+      "map": "Caucasia",
+      "players": 54,
+      "gain": "0.07661",
+      "contest": false,
+      "carry": "nkDTK",
+      "carry_gold": 43.31,
+      "payout": [
+        [
+          "nkDTK",
+          43.31
+        ],
+        [
+          "RwYTr",
+          7.69
+        ]
+      ],
+      "clan_winners": [
+        "RwYTr"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 16:25:08 GMT",
+      "map": "Hong Kong",
+      "players": 20,
+      "gain": "0.02546",
+      "contest": false,
+      "carry": "cGNw2",
+      "carry_gold": 10.78,
+      "payout": [
+        [
+          "cGNw2",
+          10.78
+        ],
+        [
+          "RMjqm",
+          6.22
+        ]
+      ],
+      "clan_winners": [
+        "cGNw2"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 16:12:52 GMT",
+      "map": "Hong Kong",
+      "players": 34,
+      "gain": "0.04790",
+      "contest": false,
+      "carry": "77dN7",
+      "carry_gold": 13.14,
+      "payout": [
+        [
+          "77dN7",
+          13.14
+        ],
+        [
+          "mKnRC",
+          6.5
+        ],
+        [
+          "-tZ6j",
+          6.42
+        ],
+        [
+          "gYWwm",
+          3.01
+        ],
+        [
+          "98Ksv",
+          1.95
+        ],
+        [
+          "RLMvT",
+          0.99
+        ]
+      ],
+      "clan_winners": [
+        "77dN7",
+        "-tZ6j"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 16:05:11 GMT",
+      "map": "Africa",
+      "players": 106,
+      "gain": "0.28588",
+      "contest": true,
+      "carry": "GbQyQ",
+      "carry_gold": 48.54,
+      "payout": [
+        [
+          "GbQyQ",
+          48.54
+        ],
+        [
+          "jdcnc",
+          20.9
+        ],
+        [
+          "3MxYh",
+          14.89
+        ],
+        [
+          "LNqL8",
+          13.94
+        ],
+        [
+          "RTLBN",
+          8.48
+        ],
+        [
+          "dkmK8",
+          6.83
+        ],
+        [
+          "gYWwm",
+          6.72
+        ],
+        [
+          "Vg5Gj",
+          6.69
+        ],
+        [
+          "QQQQ9",
+          5.54
+        ],
+        [
+          "7KTLj",
+          5.09
+        ],
+        [
+          "TnNVr",
+          4.96
+        ],
+        [
+          "77dN7",
+          4.52
+        ],
+        [
+          "BRmr8",
+          4.15
+        ],
+        [
+          "JR7RQ",
+          4.03
+        ],
+        [
+          "S8fWD",
+          3.96
+        ],
+        [
+          "Jlc9u",
+          3.58
+        ],
+        [
+          "87BRB",
+          3.56
+        ],
+        [
+          "2tD92",
+          3.48
+        ],
+        [
+          "mVQK9",
+          3.47
+        ],
+        [
+          "psE1Z",
+          3.15
+        ]
+      ],
+      "clan_winners": [
+        "GbQyQ",
+        "jdcnc",
+        "RTLBN",
+        "QQQQ9",
+        "7KTLj",
+        "TnNVr",
+        "77dN7",
+        "BRmr8",
+        "Jlc9u",
+        "87BRB",
+        "2MqtQ",
+        "-tZ6j"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 14:47:22 GMT",
+      "map": "Africa",
+      "players": 20,
+      "gain": "0.02391",
+      "contest": false,
+      "carry": "cGNw2",
+      "carry_gold": 7.57,
+      "payout": [
+        [
+          "cGNw2",
+          7.57
+        ],
+        [
+          "V8VJW",
+          2.71
+        ],
+        [
+          "jLvJt",
+          2.39
+        ],
+        [
+          "7Kgmc",
+          1.66
+        ],
+        [
+          "KQ795",
+          0.96
+        ],
+        [
+          "jkDSl",
+          0.71
+        ]
+      ],
+      "clan_winners": [
+        "cGNw2"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 14:34:58 GMT",
+      "map": "Africa",
+      "players": 19,
+      "gain": "0.02688",
+      "contest": false,
+      "carry": "Kau_e",
+      "carry_gold": 11.35,
+      "payout": [
+        [
+          "Kau_e",
+          11.35
+        ],
+        [
+          "-tZ6j",
+          4.36
+        ],
+        [
+          "NKGCL",
+          2.29
+        ]
+      ],
+      "clan_winners": [
+        "-tZ6j"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 14:04:10 GMT",
+      "map": "British Isles",
+      "players": 38,
+      "gain": "0.05215",
+      "contest": false,
+      "carry": "Q8KLn",
+      "carry_gold": 18.84,
+      "payout": [
+        [
+          "Q8KLn",
+          18.84
+        ],
+        [
+          "NrwN2",
+          6.99
+        ],
+        [
+          "Vm5Rc",
+          6.33
+        ],
+        [
+          "eKMe2",
+          1.53
+        ],
+        [
+          "-tZ6j",
+          1.31
+        ],
+        [
+          "M5jRY",
+          0.0
+        ]
+      ],
+      "clan_winners": [
+        "-tZ6j"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 14:02:50 GMT",
+      "map": "British Isles",
+      "players": 44,
+      "gain": "0.05966",
+      "contest": false,
+      "carry": "QJTVC",
+      "carry_gold": 13.1,
+      "payout": [
+        [
+          "QJTVC",
+          13.1
+        ],
+        [
+          "-tZ6j",
+          12.98
+        ],
+        [
+          "RaP1R",
+          4.74
+        ],
+        [
+          "VJBJQ",
+          3.92
+        ],
+        [
+          "vyqbr",
+          2.92
+        ],
+        [
+          "G29Tn",
+          2.33
+        ],
+        [
+          "qv5ky",
+          0.0
+        ]
+      ],
+      "clan_winners": [
+        "-tZ6j"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 09:17:48 GMT",
+      "map": "South America",
+      "players": 12,
+      "gain": "0.01741",
+      "contest": false,
+      "carry": "BqLLL",
+      "carry_gold": 7.06,
+      "payout": [
+        [
+          "BqLLL",
+          7.06
+        ],
+        [
+          "Wmdgm",
+          2.87
+        ],
+        [
+          "8DJkd",
+          2.07
+        ]
+      ],
+      "clan_winners": [
+        "BqLLL"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 09:07:44 GMT",
+      "map": "Hong Kong",
+      "players": 19,
+      "gain": "0.02611",
+      "contest": false,
+      "carry": "Q2BBq",
+      "carry_gold": 9.83,
+      "payout": [
+        [
+          "Q2BBq",
+          9.83
+        ],
+        [
+          "pP0Bh",
+          5.77
+        ],
+        [
+          "V9kKj",
+          2.4
+        ]
+      ],
+      "clan_winners": [
+        "Q2BBq"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 08:31:12 GMT",
+      "map": "Hong Kong",
+      "players": 15,
+      "gain": "0.01881",
+      "contest": false,
+      "carry": "BqLLL",
+      "carry_gold": 7.09,
+      "payout": [
+        [
+          "BqLLL",
+          7.09
+        ],
+        [
+          "QR8rn",
+          4.13
+        ],
+        [
+          "QVT2t",
+          1.79
+        ]
+      ],
+      "clan_winners": [
+        "BqLLL"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 08:26:23 GMT",
+      "map": "Japan",
+      "players": 20,
+      "gain": "0.02751",
+      "contest": false,
+      "carry": "JwD5G",
+      "carry_gold": 4.57,
+      "payout": [
+        [
+          "JwD5G",
+          4.57
+        ],
+        [
+          "i42Eb",
+          3.42
+        ],
+        [
+          "tbb9N",
+          2.21
+        ],
+        [
+          "bvYkm",
+          2.0
+        ],
+        [
+          "vz7D8",
+          1.92
+        ],
+        [
+          "JtrVg",
+          1.62
+        ],
+        [
+          "vDwkB",
+          1.21
+        ],
+        [
+          "GQwY8",
+          1.01
+        ],
+        [
+          "mqmWd",
+          0.61
+        ],
+        [
+          "34hvL",
+          0.43
+        ]
+      ],
+      "clan_winners": [
+        "tbb9N"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 08:12:45 GMT",
+      "map": "Japan",
+      "players": 20,
+      "gain": "0.02894",
+      "contest": false,
+      "carry": "TVTTT",
+      "carry_gold": 9.34,
+      "payout": [
+        [
+          "TVTTT",
+          9.34
+        ],
+        [
+          "rdd9b",
+          5.89
+        ],
+        [
+          "QN8Jj",
+          2.59
+        ],
+        [
+          "VVgcY",
+          2.18
+        ]
+      ],
+      "clan_winners": [
+        "VVgcY"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 05:54:33 GMT",
+      "map": "Hong Kong",
+      "players": 20,
+      "gain": "0.02439",
+      "contest": false,
+      "carry": "Q2BBq",
+      "carry_gold": 13.07,
+      "payout": [
+        [
+          "Q2BBq",
+          13.07
+        ],
+        [
+          "wKyMB",
+          2.58
+        ],
+        [
+          "NC7wn",
+          1.28
+        ],
+        [
+          "7bm5q",
+          0.08
+        ]
+      ],
+      "clan_winners": [
+        "Q2BBq"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 05:46:45 GMT",
+      "map": "Scandinavia",
+      "players": 26,
+      "gain": "0.03157",
+      "contest": false,
+      "carry": "Q2BBq",
+      "carry_gold": 6.9,
+      "payout": [
+        [
+          "Q2BBq",
+          6.9
+        ],
+        [
+          "-1oa3",
+          2.69
+        ],
+        [
+          "yrTTK",
+          2.52
+        ],
+        [
+          "mcbq8",
+          2.5
+        ],
+        [
+          "rqmM7",
+          1.77
+        ],
+        [
+          "gmjwY",
+          1.75
+        ],
+        [
+          "TB8V5",
+          1.47
+        ],
+        [
+          "cNJkB",
+          1.03
+        ],
+        [
+          "NGL87",
+          0.77
+        ],
+        [
+          "cWnKQ",
+          0.32
+        ],
+        [
+          "qnVtw",
+          0.26
+        ],
+        [
+          "2LjNc",
+          0.02
+        ]
+      ],
+      "clan_winners": [
+        "Q2BBq"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 04:29:29 GMT",
+      "map": "Mare Nostrum",
+      "players": 28,
+      "gain": "0.03863",
+      "contest": false,
+      "carry": "RLB7M",
+      "carry_gold": 19.09,
+      "payout": [
+        [
+          "RLB7M",
+          19.09
+        ],
+        [
+          "Q2rmM",
+          6.74
+        ],
+        [
+          "vGrvN",
+          1.17
+        ]
+      ],
+      "clan_winners": [
+        "RLB7M"
+      ],
+      "carry_omen": true
+    },
+    {
+      "time": "Sat, 12 Dec 2026 03:55:06 GMT",
+      "map": "Europe",
+      "players": 20,
+      "gain": "0.02858",
+      "contest": false,
+      "carry": "wfQUs",
+      "carry_gold": 13.32,
+      "payout": [
+        [
+          "wfQUs",
+          13.32
+        ],
+        [
+          "7rmkd",
+          3.49
+        ],
+        [
+          "4jT7t",
+          3.19
+        ]
+      ],
+      "clan_winners": [
+        "7rmkd"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 00:41:07 GMT",
+      "map": "Mare Nostrum",
+      "players": 20,
+      "gain": "0.02545",
+      "contest": false,
+      "carry": "wY5YW",
+      "carry_gold": 14.99,
+      "payout": [
+        [
+          "wY5YW",
+          14.99
+        ],
+        [
+          "RLB7M",
+          3.01
+        ]
+      ],
+      "clan_winners": [
+        "RLB7M"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 00:26:58 GMT",
+      "map": "South America",
+      "players": 20,
+      "gain": "0.02544",
+      "contest": false,
+      "carry": "QMMJd",
+      "carry_gold": 5.54,
+      "payout": [
+        [
+          "QMMJd",
+          5.54
+        ],
+        [
+          "kNDVY",
+          4.6
+        ],
+        [
+          "RKcJN",
+          3.82
+        ],
+        [
+          "WcKnm",
+          2.17
+        ],
+        [
+          "tqvWr",
+          1.64
+        ],
+        [
+          "-tOhY",
+          0.23
+        ]
+      ],
+      "clan_winners": [
+        "kNDVY"
+      ],
+      "carry_omen": false
+    },
+    {
+      "time": "Sat, 12 Dec 2026 00:09:07 GMT",
+      "map": "Japan",
+      "players": 20,
+      "gain": "0.02400",
+      "contest": false,
+      "carry": "YRLGr",
+      "carry_gold": 4.67,
+      "payout": [
+        [
+          "YRLGr",
+          4.67
+        ],
+        [
+          "LbbBt",
+          3.93
+        ],
+        [
+          "kNDVY",
+          2.96
+        ],
+        [
+          "fBvOh",
+          1.83
+        ],
+        [
+          "5pnvb",
+          1.73
+        ],
+        [
+          "bDTbg",
+          1.42
+        ],
+        [
+          "tbK-k",
+          0.45
+        ]
+      ],
+      "clan_winners": [
+        "kNDVY"
+      ],
+      "carry_omen": false
+    }
+  ]
+}
